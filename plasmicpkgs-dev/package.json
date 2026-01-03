@@ -13,7 +13,7 @@
     "@plasmicpkgs/fetch": "0.0.14",
     "@plasmicpkgs/graphql": "0.0.8",
     "@plasmicpkgs/plasmic-cms": "0.0.289",
-    "next": "^15",
+    "next": "^14",
     "react": "^19",
     "react-dom": "^19"
   },

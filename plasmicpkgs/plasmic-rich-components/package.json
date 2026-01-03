@@ -54,7 +54,7 @@
     "@types/node": "^20.8.9",
     "@types/react": "^18.2.33",
     "antd": "^5.4.0",
-    "glob": "^8.1.0",
+    "glob": "^9.0.0",
     "rollup": "^3.26.2",
     "rollup-plugin-esbuild": "^5.0.0",
     "size-limit": "^4.11.0",
