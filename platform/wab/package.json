@@ -414,7 +414,7 @@
     "resize-observer-polyfill": "^1.5.1",
     "safe-stable-stringify": "^2.4.3",
     "sass": "^1.63.4",
-    "semver": "^6.3.0",
+    "semver": "^7.5.2",
     "sharp": "^0.31.3",
     "shellsync": "^0.2.2",
     "short-uuid": "^5.2.0",
