@@ -256,7 +256,7 @@
     "async": "^3.2.0",
     "async-mutex": "^0.4.0",
     "aws-sdk": "^2.1666.0",
-    "axios": "^1.7.2",
+    "axios": "^1.13.5",
     "bcrypt": "^5.1.0",
     "body-parser": "^1.19.0",
     "browserify-zlib": "^0.2.0",
